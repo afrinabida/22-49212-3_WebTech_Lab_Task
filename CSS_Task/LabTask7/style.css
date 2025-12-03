@@ -1,0 +1,28 @@
+.stickyHeader {
+    position: sticky;
+    top: 0;
+    background: green;
+    color: white;
+    padding: 15px;
+    border-bottom: 3px;
+}
+
+.navLinks a:hover {
+    color: #ffffff;
+    margin-right: 15px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+
+.content {
+    margin-top: 30px;   
+    padding: 20px;
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+.siteTitle {
+    margin: 0;
+    padding-bottom: 5px;
+}

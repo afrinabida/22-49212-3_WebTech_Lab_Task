@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Portfolio</title>
+  <script src="script.js" defer></script>
+</head>
+<body style="font-family:Arial;">
+
+  <button id="themeBtn">Switch Theme</button>
+
+  <h2 id="greeting"></h2>
+
+  <nav>
+    <button onclick="showSection('about')">About</button>
+    <button onclick="showSection('projects')">Projects</button>
+    <button onclick="showSection('contact')">Contact</button>
+  </nav>
+
+  <section id="about">
+    <h3>About Me</h3>
+    <p>I am a student learning web development and building projects for internships.</p>
+  </section>
+
+  <section id="projects" style="display:none;">
+    <h3>My Projects</h3>
+    <p>Project details will be added here.</p>
+  </section>
+
+  <section id="contact" style="display:none;">
+    <h3>Contact Me</h3>
+    <input id="name" placeholder="Enter Name"><br>
+    <span id="nameError" style="color:red;"></span><br>
+
+    <input id="email" placeholder="Enter Email"><br>
+    <span id="emailError" style="color:red;"></span><br>
+
+    <textarea id="message" placeholder="Enter Message (10+ characters)"></textarea><br>
+    <span id="msgError" style="color:red;"></span><br>
+
+    <button onclick="validateForm()">Send Message</button>
+    <p id="success" style="color:green;"></p>
+  </section>
+
+</body>
+</html>

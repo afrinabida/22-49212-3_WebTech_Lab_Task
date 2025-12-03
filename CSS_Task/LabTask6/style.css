@@ -1,0 +1,30 @@
+.card
+{
+    height: 500px;
+    width:600px;
+    border: 50px ;
+    border-color: rgb(8, 8, 107);
+    border-radius: 10px;
+    background-color: rgb(149, 196, 234);
+    margin: 200px;
+    box-shadow: 5px 10px 8px #888888;
+}
+.container
+       {
+        padding-left: 10px;
+        position: relative;
+           
+       }
+.profile{
+        padding-top: 30px;
+        padding-left: 150px;
+        position: relative;
+}
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 4px 10px ;
+    border-radius: 12px;
+    
+}

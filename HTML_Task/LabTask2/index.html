@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> University Admission Form</title>
+    </head>
+     <body>
+        <form action=" " method="POST" enctype="multipart/form-data">
+              <fieldset>
+                <legend>Personal Info</legend>
+                <label for="userName" Required>User Name:</label>
+                <input type="text" id="userName" name="userName" placeholder="input userName" required maxlength="25"><br>
+                <label for="FaterName">Father's Name:</label>
+                <input type="text" id="FatherName" name="FatherName" placeholder="input FatherName" required maxlength="25"><br>
+                <label for="MotherName">Mother's Name:</label>
+                <input type="text" id="MotherName" name="MotherName" placeholder="input MotherName" required maxlength="25"><br>
+                <label for="birthday">Birthday:</label>
+                <input type="date" id="birthday" name="birthday" required><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br>
+                <label for="gender">Gender</label>
+                <input type="radio" id="male" name="gender" value="male" required >male
+                <input type="radio" id="female" name="gender" value="female" required>female<br>
+                <label for="country">Country:</label>
+                 <select name="country" id="country">
+                    <option id="noOption" value="">Select an option</option>
+                    <option id="usa" value="usa">USA</option>
+                    <option id="bd" value="bd">Bangladesh</option>
+                    <option id="uk" value="uk">UK</option>
+                    <option id="uk" value="uk">India</option>
+                </select><br>
+
+               </fieldset>
+
+        <form action=" " method="POST" enctype="multipart/form-data">
+            <fieldset>
+                <legend>Academic Info</legend>
+                <label for="SchoolName">School Name:</label>
+                <input type="text" id="SchoolName" name="SchoolName" required maxlength="50"><br>
+                <label for="sscResult">SSC Result:</label>
+                <input type="number" id="sscResult" name="sscResult" required><br>
+                <label for="sscPassingYear">SSC Passing Year:</label>
+                <input type="number" id="sscPassingYear" name="sscPassingYear" required><br>
+                <label for="CollegeName">College Name:</label>
+                <input type="text" id="CollegeName" name="CollegeName" required maxlength="50"><br>
+                <label for="hscResult">HSC Result:</label>
+                <input type="number" id="hscResult" name="hscResult" required ><br>
+                <label for="hscPassingYear">HSC Passing Year:</label>
+                <input type="number" id="hscPassingYear" name="hscPassingYear" required><br>
+
+<label for="preferredDepartment">Preferred Department:</label>
+            <select id="preferredDepartment" name="preferredDepartment" required>
+                <option value="">Select Department</option>
+                <option value="ComputerScience">Computer Science</option>
+                <option value="SoftwareEngineering">Software Engineering</option>
+                <option value="ElectricalEngineering">Electrical Engineering</option>
+                <option value="Pharmacy">Pharmacy</option>
+            </select>              
+            </fieldset>
+
+            
+
+            <input type="submit" id="submit" name="submit" value="submit">
+            <input type="reset" id="reset" name="reset" value="reset">
+        </form>
+     </body>
+</html>
